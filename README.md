@@ -32,7 +32,7 @@ Jacobus van 't Hoff (1852-1911) was a Dutch chemist. He showed that chemistry is
 
 **New to Java?** [Getting started](https://jquanta.dev/docs/getting_started.html) shows you step by step how to install everything and run your first program.
 
-You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
+You need Java 25 or newer. For the exercises, download this repository and open it in your IDE, for example IntelliJ IDEA. There are two parts:
 
 | Folder | What it is |
 |---|---|
@@ -40,7 +40,7 @@ You need Java 25 or newer, and [Maven](https://maven.apache.org/). For the exerc
 | [`exercises`](./exercises) | The exercises and examples. They use `SimpleChart` to draw charts |
 
 - Run [`EverydayChemistry`](./exercises/src/main/java/jquanta/chemistry/exercises/examples/EverydayChemistry.java) to see what the library can do.
-- Run `mvn test` to check that everything works. A few tests are skipped: they belong to the exercises, and are for you to switch on.
+- Run `./mvnw test` in a terminal to check that everything works, or `.\mvnw test` on Windows. It gets [Maven](https://maven.apache.org/) for you. A few tests are skipped: they belong to the exercises, and are for you to switch on.
 - Then start with the first [exercise](#exercises).
 
 ## What is in the library
