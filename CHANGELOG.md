@@ -17,6 +17,7 @@ Not released yet.
 ### Uses
 
 - JQuanta Common 0.3.1, with a fix for maps across the date line.
+- You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
 
 ## 0.1.0 (23 December 2026)
 
