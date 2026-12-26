@@ -22,7 +22,7 @@ public final class EnzymeKinetics {
     private EnzymeKinetics() {
     }
 
-    /// How fast the enzyme works at this concentration of substrate: v = Vmax · [S] / (Km + [S]).
+    /// How fast the enzyme works at this concentration of substrate: `v = Vmax · [S] / (Km + [S])`.
     ///
     /// Vmax is the activity at full speed, with a lot of substrate. Km, the Michaelis constant, is the concentration at
     /// which the enzyme works at half of its full speed.
